@@ -15,7 +15,7 @@
 <body class="boot release">
 <div id="root">
   <header id="top">
-    <div class="brand"><b>SPOONER</b><i>//</i><span>SYSTEMS</span><small>STAR CITIZEN COMPANION</small><button id="updBanner" class="updbanner" type="button"></button></div>
+    <div class="brand"><b>SPOONER</b><i>//</i><span>SYSTEMS</span><em id="verTag" class="vertag"></em><small>STAR CITIZEN COMPANION</small></div>
     <nav id="tabs">
       <button data-p="suit">ON FOOT</button>
       <button data-p="flight">FLIGHT</button>
@@ -26,6 +26,7 @@
     <button id="autoBtn" class="chip"><span class="dot"></span>AUTO SWITCH</button>
     <button id="editBtn" class="chip" title="Hide the panels you don't want on this tab"><span data-icon="panels"></span><span class="t"><b class="e">EDIT PANELS</b><b class="d">DONE</b></span></button>
     <div class="spacer"></div>
+    <div id="updBox" class="updbox"></div>
     <div id="src" class="badge demo"><span class="dot"></span><span class="t">DEMO</span><small class="s"></small></div>
     <button id="pinBtn" class="iconbtn" title="Keep on top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l-1 6 4 4H6l4-4z"/><path d="M12 13v8"/></svg></button>
     <button id="lockBtn" class="lock"><span class="ico"></span><span class="t">COCKPIT LOCK</span><span class="hold"></span></button>
@@ -236,6 +237,7 @@
       <div class="updsec" id="updSec">
         <div class="ptitle" style="margin-top:6px"><span data-icon="gear"></span>UPDATES</div>
         <div class="srow wide"><div class="seg3"><button data-upd="check">CHECK FOR UPDATES</button><button data-upd="install" id="updInstall">INSTALL</button></div></div>
+        <div class="srow wide" id="autoUpdRow"><span>UPDATE WHEN THE APP STARTS<small>AN UPDATE THAT'S OUT WHEN YOU OPEN THE APP DOWNLOADS AND INSTALLS BY ITSELF</small></span><div class="seg3"><button data-au="1">ON</button><button data-au="0">OFF</button></div></div>
         <div class="updinfo"><span id="updVer"></span><span id="updStat"></span></div>
         <div class="snote updnotes" id="updNotes"></div>
       </div>
