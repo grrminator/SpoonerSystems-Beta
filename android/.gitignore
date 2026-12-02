@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.cxx/
+captures/
+.kotlin/
+# Spooner's own files are copied in at build time from the repo root - never commit the copies
+app/src/main/assets/spooner/

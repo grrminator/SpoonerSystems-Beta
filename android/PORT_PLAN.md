@@ -94,9 +94,9 @@ The shell also posts to the page: `host`, `popped`, `browsed`, `overlay-blocked`
 
 ## 4. Milestones
 
-1. **Spike:** Chaquopy + Python 3.13 runs `dash_server.pyc`; the page loads in a WebView from `127.0.0.1:7820` and shows the demo mode. Find out whether grpcio installs.
-2. **Relay client:** mirror + gRPC tunnel + state from the game PC; badge shows LIVE with real telemetry.
-3. **Bridge:** host messages; key presses reach the game through the relay.
+1. **Spike:** Chaquopy + Python 3.13 runs `dash_server.pyc`; the page loads in a WebView from `127.0.0.1:7820`. grpcio has no Android builds, so this uses the pure-Python `grpc` stand-in. *Built; tested off-device.*
+2. **Relay client:** mirror + gRPC tunnel + state from the game PC; badge shows LIVE with real telemetry. *Built; tested off-device against a stand-in game PC relay.*
+3. **Bridge:** host messages; key presses reach the game through the relay. *Built (copy, openurl, quit, press, host); the rest are ignored on Android.*
 4. **Polish:** settings screen (game PC address, token), background/keep-awake, landscape/full screen, icon, credits screen.
 5. **Release:** signed APK on the fork's Releases page, with credits to CitizenSpooner and CIG.
 
