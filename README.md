@@ -1,21 +1,25 @@
 # Spooner Systems
 
+> [!IMPORTANT]
+> **This page is the only official Spooner Systems.** Copies, ports and changed
+> versions from anywhere else aren't made, checked or supported by us, and you
+> use them at your own risk. The app only installs updates from here.
+
 A live cockpit dashboard for **Star Citizen**. It shows your ship, power,
 flight data, contracts and your own vitals on a second screen or in a floating
 window, so you can hide the in-game HUD and still see everything. Tap its
 buttons to press your own keybinds in the game.
 
-**Beta 0.1.39 - for invited testers. Please don't share the files or the link.**
+**Beta 0.1.40 - for invited testers. Please don't share the files or the link.**
 
 Unofficial and fan-made: not affiliated with, endorsed or supported by Cloud
 Imperium or Corsair (please don't ask CIG support about it). Star Citizen(R),
 Squadron 42(R), RSI(R) and Cloud Imperium(R) are trademarks of Cloud Imperium
 Rights LLC; the ships, their models, names and all other game content belong to
 Cloud Imperium Rights LLC and Ltd. Free and never for sale: if you paid for it,
-you were misled, and this page is the only official download. As-is and at your
-own risk, and following Star Citizen's own terms is up to you. See
-[LICENSE](LICENSE) for what you may and may not do with it, what it does with
-the game, and exactly what leaves your PC.
+you were misled. As-is and at your own risk, and following Star Citizen's own
+terms is up to you. See [LICENSE](LICENSE) for what you may and may not do with
+it, what it does with the game, and exactly what leaves your PC.
 
 ---
 
